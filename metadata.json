@@ -1,0 +1,6 @@
+{
+  "name": "AI Quiz Generator",
+  "description": "An interactive full-stack app featuring a terminal game simulator, dynamic AI-powered python quiz builder, and downloadable project submission files (quiz.py, questions.txt, README.md, scores.txt).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
